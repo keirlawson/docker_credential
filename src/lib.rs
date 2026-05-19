@@ -125,7 +125,6 @@ where
     if let Some(auth) = conf.get_auth(server) {
         let credential = decode_auth(auth)?;
         if let Some((username, password)) = conf.get_username_password(server) {
-            // Both auth and username/password are present: verify they are consistent
             let expected = DockerCredential::UsernamePassword(username.clone(), password.clone());
             if credential != expected {
                 return Err(CredentialRetrievalError::CredentialMismatchError);
