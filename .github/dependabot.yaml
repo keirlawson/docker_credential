@@ -4,11 +4,11 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
-    groups:
-      minor-and-patch:
+    allow:
+      - dependency-name: "*"
         update-types:
-          - minor
-          - patch
+          - "version-update:semver-minor"
+          - "version-update:semver-major"
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
