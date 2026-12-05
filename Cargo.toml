@@ -16,4 +16,4 @@ base64 = { version = "0.23", default-features = false, features = ["std"] }
 
 [dev-dependencies]
 clap = { version = "4.5.37", features = ["derive"] }
-rstest = "0.26.1"
+rstest = "0.29.1"
