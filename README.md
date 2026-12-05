@@ -33,3 +33,9 @@ match credential {
 };
 
 ```
+
+## AI Policy
+
+AI-assisted code is welcome. You are responsible for understanding, reviewing,
+and testing what you submit. Write discussions and opinions in your own voice.
+See the [AI policy](./AI_POLICY.md) for details.
